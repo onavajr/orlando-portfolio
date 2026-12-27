@@ -117,3 +117,20 @@ nav a[aria-current="page"]:after{right:0}
 .musicland-art-title span { color: var(--teal); }
 .musicland-art-copy > p:last-child { margin: 0; color: #e6f3ff; }
 .musicland-actions { margin-top: 22px; }
+
+/* GGshoppers portfolio card */
+.ggshoppers-project { margin-top: 28px; }
+.project-art.ggshoppers-art {
+  min-height: 300px;
+  background: radial-gradient(ellipse at 50% 30%, #30221a, #070707 75%);
+  display:flex; align-items:center; justify-content:center; gap:14px;
+}
+.ggshoppers-brand { display:block; width:min(100%, 340px); height:auto; border-radius:8px; }
+.ggshoppers-preview { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); width:100%; gap:8px; }
+.ggshoppers-photo {
+  aspect-ratio:1; border-radius:5px; border:1px solid #b38a4d66;
+  background-image:url('assets/ggshoppers-catalog.webp'); background-size:400% 300%; background-repeat:no-repeat;
+}
+.ggshoppers-photo.watch { background-position:66.6667% 0; }
+.ggshoppers-photo.jacket { background-position:0 0; }
+.ggshoppers-photo.headphones { background-position:66.6667% 100%; }
